@@ -34,15 +34,22 @@
 
 
 
-function josephine(age){
-    return new Promise((resolve, reject) => {
-        if (age > 0) resolve (
-        ( `${age}`))
-    else reject (
-        ("input is invalid")
-    )
-    })
-} josephine(21)
- .then((age) => console.log("name:", age))
- .catch((err) => console.log(err.message))
- .finally(() => console.log("hello alien"))
+// function josephine(age){
+//     return new Promise((resolve, reject) => {
+//         if (age > 0) resolve (
+//         ( `${age}`))
+//     else reject (
+//         ("input is invalid")
+//     )
+//     })
+// } josephine(21)
+//  .then((age) => console.log("name:", age))
+//  .catch((err) => console.log(err.message))
+//  .finally(() => console.log("hello alien"))
+
+
+// const numbers = [ 4,2,4,5,6,9,1]
+
+// const clean = numbers.indexOf(1)
+
+// console.log(clean)
